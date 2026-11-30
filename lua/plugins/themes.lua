@@ -1,5 +1,5 @@
 local default_theme = "catppuccin"
-local rust_theme = "ashen"
+local rust_theme = "catppuccin"
 
 vim.api.nvim_create_autocmd("BufEnter", {
 	group = vim.api.nvim_create_augroup("RustThemeSwitcher", { clear = true }),

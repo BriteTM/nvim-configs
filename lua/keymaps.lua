@@ -9,6 +9,7 @@ map({ 'n', 'x' }, '<leader>p', '"+p', { desc = 'Paste from CB' })
 map({ 'n', 'x' }, '<leader>fd', '<Cmd>Fb ~/Documents/Reports<CR>', { desc = 'Find Reports' })
 map('n', 'j', "v:count == 0 ? 'gj' : 'j'", { expr = true, silent = true })
 map('n', 'k', "v:count == 0 ? 'gk' : 'k'", { expr = true, silent = true })
+map('n', '<leader>ll', '<Cmd>LspLog<CR>', { desc = 'LspLog' })
 
 vim.keymap.set({ "n", "o", "x" }, "w", "<cmd>lua require('spider').motion('w')<CR>")
 vim.keymap.set({ "n", "o", "x" }, "e", "<cmd>lua require('spider').motion('e')<CR>")
